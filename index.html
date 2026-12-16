@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Muhammad Hamza Ali | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #f5f3e9;
+    --surface: #ffffff;
+    --dark: #202923;
+    --green: #16845b;
+    --green-light: #d8eee2;
+    --text: #26332c;
+    --muted: #68756d;
+    --gold: #d6a84f;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 8%;
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px #00000020;
+}
+
+.logo {
+    color: #73d6a5;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #f5f3e9;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #73d6a5;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 88vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background:
+        radial-gradient(circle at 85% 15%, #d8eee2, transparent 35%),
+        linear-gradient(135deg, #f5f3e9, #e5eddf);
+}
+
+.hero h3 {
+    color: var(--green);
+    font-size: 15px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: var(--dark);
+    font-size: clamp(38px, 6vw, 66px);
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 15px 34px;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--dark);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #16845b35;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    color: var(--green);
+    margin-bottom: 45px;
+    font-weight: 800;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 2;
+}
+
+.info-box {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 30px;
+    background: var(--green-light);
+    color: var(--green);
+    border-left: 5px solid var(--green);
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: var(--surface);
+    padding: 34px 26px;
+    width: 280px;
+    border: 1px solid #e1e7df;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #26332c0c;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    border-color: var(--green);
+    box-shadow: 0 12px 28px #16845b20;
+}
+
+.card h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ALTERNATE SECTION */
+
+#education, #skills {
+    background: #eaece2;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--dark);
+}
+
+.contact h2 {
+    color: #73d6a5;
+}
+
+.contact p {
+    color: #e2e9e2;
+    margin: 19px;
+    font-size: 16px;
+}
+
+.contact strong {
+    color: #73d6a5;
+}
+
+.contact a.email {
+    color: #d6e9b9;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact a.email:hover {
+    text-decoration: underline;
+}
+
+.contact .btn {
+    margin-top: 20px;
+    background: var(--gold);
+    color: #202923;
+}
+
+.contact .btn:hover {
+    background: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #151d18;
+    padding: 28px;
+    text-align: center;
+    color: #c2cec4;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Hamza Ali.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+    <div>
+        <h3>WELCOME TO MY DIGITAL PORTFOLIO</h3>
+
+        <h1>I'm <span>Muhammad Hamza Ali</span></h1>
+
+        <p>
+            Electrical Engineering Student<br>
+            Institute of Space Technology
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        My name is Muhammad Hamza Ali. I am an Electrical
+        Engineering student at the Institute of Space Technology.
+        I am interested in electrical engineering, electronics,
+        modern communication systems, robotics and emerging
+        technologies. I enjoy learning new technical concepts,
+        solving engineering problems and developing practical
+        skills to build a successful career in engineering.
+    </p>
+
+    <div class="info-box">
+        Roll Number: 260401069
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2>Educational Background</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>University</h3>
+            <p>Institute of Space Technology</p>
+            <p>Electrical Engineering</p>
+            <p>Currently Studying</p>
+        </div>
+
+        <div class="card">
+            <h3>College</h3>
+            <p>Cadet College Choa Saidan Shah</p>
+            <p>Chakwal, Pakistan</p>
+            <p>Intermediate Education</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+    <h2>Academic Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Electrical Engineering</h3>
+            <p>Exploring electrical systems, circuit analysis and engineering applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electronics</h3>
+            <p>Learning about electronic components, devices and circuit design.</p>
+        </div>
+
+        <div class="card">
+            <h3>Communication Systems</h3>
+            <p>Understanding modern wireless communication and networking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Robotics</h3>
+            <p>Exploring automation, robotics and intelligent machines.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Electrical Circuits</h3>
+            <p>Fundamentals of circuit analysis and electrical components.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electronics</h3>
+            <p>Basic electronic devices and circuit fundamentals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Programming concepts and logical problem solving.</p>
+        </div>
+
+        <div class="card">
+            <h3>MS Office</h3>
+            <p>Microsoft Word, Excel and PowerPoint.</p>
+        </div>
+
+        <div class="card">
+            <h3>Teamwork</h3>
+            <p>Collaboration and working on academic projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Problem Solving</h3>
+            <p>Analytical thinking and engineering problem solving.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Robotics Car</h3>
+            <p>A college robotics project involving engineering concepts and practical learning.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electrical Circuits</h3>
+            <p>Practical experiments involving electrical circuits and components.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electronics Project</h3>
+            <p>Exploring electronic components and their practical applications.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Get In Touch</h2>
+
+    <p><strong>Name:</strong> Muhammad Hamza Ali</p>
+
+    <p><strong>Roll Number:</strong> 260401069</p>
+
+    <p><strong>University:</strong> Institute of Space Technology</p>
+
+    <p><strong>College:</strong> Cadet College Choa Saidan Shah, Chakwal</p>
+
+    <p>
+        <strong>Email:</strong>
+        <a class="email" href="mailto:malik903ali@gmail.com">
+            malik903ali@gmail.com
+        </a>
+    </p>
+
+    <p><strong>Location:</strong> Pakistan</p>
+
+    <a href="mailto:malik903ali@gmail.com" class="btn">
+        Contact Me
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 Muhammad Hamza Ali |
+        Electrical Engineering Portfolio
+    </p>
+</footer>
+
+</body>
+</html>
